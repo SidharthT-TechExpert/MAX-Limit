@@ -1,0 +1,23 @@
+{
+  "name": "max-limit",
+  "version": "1.0.0",
+  "description": "Do more quns",
+  "homepage": "https://github.com/SidharthT-TechExpert/MAX-Limit#readme",
+  "bugs": {
+    "url": "https://github.com/SidharthT-TechExpert/MAX-Limit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SidharthT-TechExpert/MAX-Limit.git"
+  },
+  "license": "ISC",
+  "author": "Sidharth T",
+  "type": "module",
+  "main": "fs.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node": "^24.16.0"
+  }
+}
