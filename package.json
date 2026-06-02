@@ -13,11 +13,12 @@
   "license": "ISC",
   "author": "Sidharth T",
   "type": "module",
-  "main": "fs.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "express": "^5.2.1",
     "node": "^24.16.0"
   }
 }
